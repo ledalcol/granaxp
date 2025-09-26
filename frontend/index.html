@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finanças Sem Crise - Educação Financeira para Jovens</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <i class="fas fa-coins"></i>
+                    <span>GranaXP</span>
+                </div>
+                <ul class="nav-menu" id="nav-menu">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link active">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#education" class="nav-link">Educação</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#quiz" class="nav-link">Quiz</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#simulator" class="nav-link">Simulador</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#investments" class="nav-link">Investimentos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#blog" class="nav-link">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#parents" class="nav-link">Pais</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#profile" class="nav-link" id="profile-link" style="display: none;">
+                            <i class="fas fa-user"></i> Perfil
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link" id="login-link">
+                            <i class="fas fa-sign-in-alt"></i> Entrar
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link" id="logout-link" style="display: none;">
+                            <i class="fas fa-sign-out-alt"></i> Sair
+                        </a>
+                    </li>
+                </ul>
+                <div class="nav-toggle" id="nav-toggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <div class="hero">
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        <span class="highlight">GranaXP</span><br>
+                        Educação Financeira para Jovens
+                    </h1>
+                    <p class="hero-subtitle">
+                        Aprenda a gerenciar seu dinheiro de forma inteligente e construa um futuro financeiro de sucesso!
+                    </p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary" onclick="showSection('quiz')">
+                            <i class="fas fa-play"></i> Começar Quiz
+                        </button>
+                        <button class="btn btn-secondary" onclick="showSection('education')">
+                            <i class="fas fa-book"></i> Quero Aprender!
+                        </button>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="hero-illustration">
+                        <i class="fas fa-piggy-bank"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Features -->
+            <div class="features">
+                <div class="container">
+                    <h2 class="section-title">O que você vai aprender?</h2>
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-calculator"></i>
+                            </div>
+                            <h3>Orçamento Pessoal</h3>
+                            <p>Aprenda a organizar suas finanças e controlar seus gastos de forma eficiente.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h3>Investimentos</h3>
+                            <p>Descubra como fazer seu dinheiro trabalhar para você desde cedo.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <h3>Educação Financeira</h3>
+                            <p>Conceitos básicos explicados de forma simples e divertida.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimonials -->
+            <div class="testimonials">
+                <div class="container">
+                    <h2 class="section-title">O que os jovens estão dizendo?</h2>
+                    <div class="testimonials-grid">
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <p>"Agora entendo como funciona o dinheiro! Consegui economizar R$ 200 este mês!"</p>
+                            </div>
+                            <div class="testimonial-author">
+                                <strong>Maria, 16 anos</strong>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <p>"O simulador me ajudou a planejar minha mesada. Super prático!"</p>
+                            </div>
+                            <div class="testimonial-author">
+                                <strong>João, 15 anos</strong>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <p>"Finalmente aprendi sobre investimentos de forma simples!"</p>
+                            </div>
+                            <div class="testimonial-author">
+                                <strong>Ana, 17 anos</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Login/Register Section -->
+        <section id="auth" class="section">
+            <div class="auth-container">
+                <div class="auth-card">
+                    <div class="auth-header">
+                        <h2 id="auth-title">Entrar</h2>
+                        <p id="auth-subtitle">Acesse sua conta para continuar aprendendo</p>
+                    </div>
+                    
+                    <form id="auth-form" class="auth-form">
+                        <div class="form-group" id="username-group" style="display: none;">
+                            <label for="username">Nome de usuário</label>
+                            <input type="text" id="username" name="username" required>
+                        </div>
+                        
+                        <div class="form-group" id="age-group" style="display: none;">
+                            <label for="age">Idade</label>
+                            <input type="number" id="age" name="age" min="13" max="25" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="password">Senha</label>
+                            <input type="password" id="password" name="password" required>
+                        </div>
+                        
+                        <div class="form-group" id="confirm-password-group" style="display: none;">
+                            <label for="confirmPassword">Confirmar senha</label>
+                            <input type="password" id="confirmPassword" name="confirmPassword">
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-full" id="auth-submit">
+                            Entrar
+                        </button>
+                    </form>
+                    
+                    <div class="auth-footer">
+                        <p id="auth-switch-text">Não tem uma conta?</p>
+                        <button type="button" id="auth-switch" class="btn-link">
+                            Criar conta
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section">
+            <div class="container">
+                <h2 class="section-title">Educação Financeira</h2>
+                <p class="section-subtitle">Aprenda os conceitos básicos de forma simples e divertida</p>
+                
+                <div class="education-grid" id="education-content">
+                    <!-- Conteúdo será carregado via JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Quiz Section -->
+        <section id="quiz" class="section">
+            <div class="container">
+                <h2 class="section-title">Quiz de Educação Financeira</h2>
+                <p class="section-subtitle">Teste seus conhecimentos e receba dicas personalizadas</p>
+                
+                <div class="quiz-container" id="quiz-container">
+                    <div class="quiz-start" id="quiz-start">
+                        <div class="quiz-intro">
+                            <i class="fas fa-brain"></i>
+                            <h3>Pronto para testar seus conhecimentos?</h3>
+                            <p>Este quiz tem 7 perguntas sobre educação financeira. Boa sorte!</p>
+                            <button class="btn btn-primary" onclick="startQuiz()">
+                                <i class="fas fa-play"></i> Começar Quiz
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="quiz-content" id="quiz-content" style="display: none;">
+                        <div class="quiz-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" id="quiz-progress"></div>
+                            </div>
+                            <span class="progress-text" id="quiz-progress-text">Pergunta 1 de 7</span>
+                        </div>
+                        
+                        <div class="quiz-question" id="quiz-question">
+                            <!-- Pergunta será carregada via JavaScript -->
+                        </div>
+                        
+                        <div class="quiz-options" id="quiz-options">
+                            <!-- Opções serão carregadas via JavaScript -->
+                        </div>
+                        
+                        <div class="quiz-actions">
+                            <button class="btn btn-primary" id="quiz-next" onclick="nextQuestion()" disabled>
+                                Próxima Pergunta
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="quiz-result" id="quiz-result" style="display: none;">
+                        <!-- Resultado será carregado via JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Simulator Section -->
+        <section id="simulator" class="section">
+            <div class="container">
+                <h2 class="section-title">Simulador de Orçamento</h2>
+                <p class="section-subtitle">Planeje seus gastos e visualize seu saldo</p>
+                
+                <div class="simulator-container">
+                    <div class="simulator-form">
+                        <form id="budget-form" class="form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="income">Renda/Mesada (R$)</label>
+                                    <input type="number" id="income" name="income" min="0" step="0.01" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="fixedExpenses">Gastos Fixos (R$)</label>
+                                    <input type="number" id="fixedExpenses" name="fixedExpenses" min="0" step="0.01" required>
+                                    <small>Transporte, alimentação básica, etc.</small>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="variableExpenses">Gastos Variáveis (R$)</label>
+                                    <input type="number" id="variableExpenses" name="variableExpenses" min="0" step="0.01" required>
+                                    <small>Lanche, diversão, compras, etc.</small>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="savingsGoal">Meta de Poupança (R$)</label>
+                                    <input type="number" id="savingsGoal" name="savingsGoal" min="0" step="0.01" required>
+                                    <small>Quanto você quer guardar por mês</small>
+                                </div>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-full">
+                                <i class="fas fa-calculator"></i> Simular Orçamento
+                            </button>
+                        </form>
+                    </div>
+                    
+                    <div class="simulator-result" id="simulator-result" style="display: none;">
+                        <!-- Resultado será carregado via JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Investments Section -->
+        <section id="investments" class="section">
+            <div class="container">
+                <h2 class="section-title">Investimentos Iniciais</h2>
+                <p class="section-subtitle">Introdução aos investimentos para jovens</p>
+                
+                <div class="investments-content">
+                    <div class="investment-types">
+                        <div class="investment-card">
+                            <div class="investment-icon">
+                                <i class="fas fa-university"></i>
+                            </div>
+                            <h3>Tesouro Direto</h3>
+                            <p>Investimento seguro do governo brasileiro. Ideal para começar!</p>
+                            <ul>
+                                <li>✅ Baixo risco</li>
+                                <li>✅ A partir de R$ 30</li>
+                                <li>✅ Rendimento garantido</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="investment-card">
+                            <div class="investment-icon">
+                                <i class="fas fa-building"></i>
+                            </div>
+                            <h3>CDB</h3>
+                            <p>Certificado de Depósito Bancário. Seguro e com boa rentabilidade.</p>
+                            <ul>
+                                <li>✅ Proteção do FGC</li>
+                                <li>✅ Liquidez diária</li>
+                                <li>✅ Rendimento acima da poupança</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="investment-card">
+                            <div class="investment-icon">
+                                <i class="fas fa-chart-pie"></i>
+                            </div>
+                            <h3>Fundos de Investimento</h3>
+                            <p>Diversificação automática com gestão profissional.</p>
+                            <ul>
+                                <li>✅ Diversificação</li>
+                                <li>✅ Gestão profissional</li>
+                                <li>✅ Acesso a diferentes ativos</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="investment-simulator">
+                        <h3>Simulador de Investimento</h3>
+                        <form id="investment-form" class="form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="initialAmount">Valor Inicial (R$)</label>
+                                    <input type="number" id="initialAmount" name="initialAmount" min="0" step="0.01" value="100">
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="monthlyAmount">Valor Mensal (R$)</label>
+                                    <input type="number" id="monthlyAmount" name="monthlyAmount" min="0" step="0.01" value="50">
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="timePeriod">Período (anos)</label>
+                                    <input type="number" id="timePeriod" name="timePeriod" min="1" max="30" value="5">
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="interestRate">Taxa de Juros (% ao ano)</label>
+                                    <input type="number" id="interestRate" name="interestRate" min="0" max="20" step="0.1" value="6">
+                                </div>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-full">
+                                <i class="fas fa-chart-line"></i> Simular Investimento
+                            </button>
+                        </form>
+                        
+                        <div class="investment-result" id="investment-result" style="display: none;">
+                            <!-- Resultado será carregado via JavaScript -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Section -->
+        <section id="blog" class="section">
+            <div class="container">
+                <h2 class="section-title">Blog de Dicas e Artigos</h2>
+                <p class="section-subtitle">Conteúdos adicionais sobre finanças e comportamento</p>
+                
+                <div class="blog-filters">
+                    <button class="filter-btn active" data-category="all">Todos</button>
+                    <button class="filter-btn" data-category="Economia">Economia</button>
+                    <button class="filter-btn" data-category="Bancos">Bancos</button>
+                    <button class="filter-btn" data-category="Investimentos">Investimentos</button>
+                    <button class="filter-btn" data-category="Renda">Renda</button>
+                </div>
+                
+                <div class="blog-grid" id="blog-grid">
+                    <!-- Artigos serão carregados via JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Parents Section -->
+        <section id="parents" class="section">
+            <div class="container">
+                <h2 class="section-title">Área para Pais e Educadores</h2>
+                <p class="section-subtitle">Recursos para apoiar a educação financeira dos jovens</p>
+                
+                <div class="parents-content">
+                    <div class="parents-guides">
+                        <div class="guide-card">
+                            <div class="guide-icon">
+                                <i class="fas fa-book"></i>
+                            </div>
+                            <h3>Guia para Pais</h3>
+                            <p>Como conversar sobre dinheiro com adolescentes</p>
+                            <ul>
+                                <li>✅ Dicas para introduzir o tema</li>
+                                <li>✅ Atividades práticas</li>
+                                <li>✅ Como dar mesada</li>
+                                <li>✅ Ensinar sobre trabalho</li>
+                            </ul>
+                            <button class="btn btn-secondary">Baixar Guia</button>
+                        </div>
+                        
+                        <div class="guide-card">
+                            <div class="guide-icon">
+                                <i class="fas fa-chalkboard-teacher"></i>
+                            </div>
+                            <h3>Recursos para Educadores</h3>
+                            <p>Materiais para usar em sala de aula</p>
+                            <ul>
+                                <li>✅ Planos de aula</li>
+                                <li>✅ Atividades interativas</li>
+                                <li>✅ Exercícios práticos</li>
+                                <li>✅ Avaliações</li>
+                            </ul>
+                            <button class="btn btn-secondary">Acessar Recursos</button>
+                        </div>
+                    </div>
+                    
+                    <div class="parents-tips">
+                        <h3>Dicas Importantes</h3>
+                        <div class="tips-grid">
+                            <div class="tip-card">
+                                <i class="fas fa-lightbulb"></i>
+                                <h4>Seja um exemplo</h4>
+                                <p>As crianças aprendem mais observando do que ouvindo. Pratique o que ensina!</p>
+                            </div>
+                            
+                            <div class="tip-card">
+                                <i class="fas fa-hand-holding-heart"></i>
+                                <h4>Paciência é fundamental</h4>
+                                <p>Educação financeira é um processo. Seja paciente e consistente.</p>
+                            </div>
+                            
+                            <div class="tip-card">
+                                <i class="fas fa-gamepad"></i>
+                                <h4>Torne divertido</h4>
+                                <p>Use jogos, simulações e atividades práticas para ensinar.</p>
+                            </div>
+                            
+                            <div class="tip-card">
+                                <i class="fas fa-comments"></i>
+                                <h4>Abra o diálogo</h4>
+                                <p>Converse sobre dinheiro de forma natural e sem tabus.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Profile Section -->
+        <section id="profile" class="section">
+            <div class="container">
+                <h2 class="section-title">Meu Perfil</h2>
+                <p class="section-subtitle">Gerencie seus dados e acompanhe seu progresso</p>
+                
+                <div class="profile-container">
+                    <div class="profile-sidebar">
+                        <div class="profile-avatar">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <h3 id="profile-username">Nome do Usuário</h3>
+                        <p id="profile-email">email@exemplo.com</p>
+                        <p id="profile-age">Idade: -- anos</p>
+                    </div>
+                    
+                    <div class="profile-content">
+                        <div class="profile-tabs">
+                            <button class="tab-btn active" data-tab="edit">Editar Dados</button>
+                            <button class="tab-btn" data-tab="stats">Estatísticas</button>
+                            <button class="tab-btn" data-tab="history">Histórico</button>
+                        </div>
+                        
+                        <div class="tab-content active" id="edit-tab">
+                            <form id="profile-form" class="form">
+                                <div class="form-group">
+                                    <label for="profile-username-input">Nome de usuário</label>
+                                    <input type="text" id="profile-username-input" name="username" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="profile-age-input">Idade</label>
+                                    <input type="number" id="profile-age-input" name="age" min="13" max="25" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="profile-email-input">E-mail</label>
+                                    <input type="email" id="profile-email-input" name="email" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="current-password">Senha atual (para alterar)</label>
+                                    <input type="password" id="current-password" name="currentPassword">
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="new-password">Nova senha</label>
+                                    <input type="password" id="new-password" name="newPassword">
+                                </div>
+                                
+                                <button type="submit" class="btn btn-primary">
+                                    <i class="fas fa-save"></i> Salvar Alterações
+                                </button>
+                            </form>
+                        </div>
+                        
+                        <div class="tab-content" id="stats-tab">
+                            <div class="stats-grid">
+                                <div class="stat-card">
+                                    <div class="stat-icon">
+                                        <i class="fas fa-brain"></i>
+                                    </div>
+                                    <div class="stat-info">
+                                        <h4>Quizzes Realizados</h4>
+                                        <p id="stats-quizzes">0</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="stat-card">
+                                    <div class="stat-icon">
+                                        <i class="fas fa-trophy"></i>
+                                    </div>
+                                    <div class="stat-info">
+                                        <h4>Melhor Pontuação</h4>
+                                        <p id="stats-best-score">0%</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="stat-card">
+                                    <div class="stat-icon">
+                                        <i class="fas fa-calculator"></i>
+                                    </div>
+                                    <div class="stat-info">
+                                        <h4>Simulações</h4>
+                                        <p id="stats-simulations">0</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="stat-card">
+                                    <div class="stat-icon">
+                                        <i class="fas fa-chart-line"></i>
+                                    </div>
+                                    <div class="stat-info">
+                                        <h4>Pontuação Média</h4>
+                                        <p id="stats-avg-score">0%</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="tab-content" id="history-tab">
+                            <div class="history-content">
+                                <h3>Histórico de Quizzes</h3>
+                                <div id="quiz-history">
+                                    <!-- Histórico será carregado via JavaScript -->
+                                </div>
+                                
+                                <h3>Histórico de Simulações</h3>
+                                <div id="simulation-history">
+                                    <!-- Histórico será carregado via JavaScript -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Finanças Sem Crise</h3>
+                    <p>Educação financeira para jovens de forma simples e divertida.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Úteis</h4>
+                    <ul>
+                        <li><a href="#education">Educação</a></li>
+                        <li><a href="#quiz">Quiz</a></li>
+                        <li><a href="#simulator">Simulador</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <p>contato@financassemcrise.com</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Finanças Sem Crise. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/app.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/quiz.js"></script>
+    <script src="js/simulator.js"></script>
+    <script src="js/blog.js"></script>
+    <script src="js/profile.js"></script>
+</body>
+</html>

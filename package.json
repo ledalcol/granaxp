@@ -1,0 +1,27 @@
+{
+  "name": "financas-sem-crise",
+  "version": "1.0.0",
+  "description": "Aplicação web educativa de educação financeira para jovens",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js",
+    "test": "node simple-server.js",
+    "install-deps": "npm install"
+  },
+  "keywords": ["educação financeira", "jovens", "orçamento", "investimentos"],
+  "author": "Equipe Finanças Sem Crise",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "sqlite3": "^5.1.6",
+    "swagger-ui-express": "^5.0.0",
+    "swagger-jsdoc": "^6.2.8"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

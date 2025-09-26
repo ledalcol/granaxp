@@ -1,0 +1,613 @@
+/* Responsive Design */
+
+/* Tablets (768px e abaixo) */
+@media (max-width: 768px) {
+    /* Header */
+    .nav-menu {
+        position: fixed;
+        left: -100%;
+        top: 80px;
+        flex-direction: column;
+        background-color: var(--white);
+        width: 100%;
+        text-align: center;
+        transition: 0.3s;
+        box-shadow: var(--shadow-lg);
+        padding: var(--spacing-8) 0;
+        gap: var(--spacing-4);
+    }
+
+    .nav-menu.active {
+        left: 0;
+    }
+
+    .nav-toggle {
+        display: flex;
+    }
+
+    .nav-toggle.active .bar:nth-child(2) {
+        opacity: 0;
+    }
+
+    .nav-toggle.active .bar:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+
+    .nav-toggle.active .bar:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+
+    /* Hero Section */
+    .hero {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-8);
+        text-align: center;
+    }
+
+    .hero-title {
+        font-size: var(--font-size-3xl);
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-illustration {
+        width: 250px;
+        height: 250px;
+    }
+
+    .hero-illustration i {
+        font-size: 6rem;
+    }
+
+    /* Features */
+    .features-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-6);
+    }
+
+    /* Testimonials */
+    .testimonials-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-6);
+    }
+
+    /* Forms */
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    /* Education */
+    .education-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-6);
+    }
+
+    /* Investments */
+    .investments-content {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-8);
+    }
+
+    /* Blog */
+    .blog-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-6);
+    }
+
+    .blog-filters {
+        justify-content: flex-start;
+        overflow-x: auto;
+        padding-bottom: var(--spacing-2);
+    }
+
+    .filter-btn {
+        white-space: nowrap;
+        flex-shrink: 0;
+    }
+
+    /* Parents */
+    .parents-guides {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-6);
+    }
+
+    .tips-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-4);
+    }
+
+    /* Profile */
+    .profile-container {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-6);
+    }
+
+    .profile-tabs {
+        flex-direction: column;
+    }
+
+    .tab-btn {
+        border-bottom: 1px solid var(--gray-200);
+        border-right: none;
+    }
+
+    .tab-btn:last-child {
+        border-bottom: none;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-4);
+    }
+
+    /* Footer */
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-6);
+        text-align: center;
+    }
+
+    .social-links {
+        justify-content: center;
+    }
+
+    /* Calculations */
+    .calculations {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-3);
+    }
+
+    /* Investment Summary */
+    .investment-summary {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-3);
+    }
+}
+
+/* Mobile (480px e abaixo) */
+@media (max-width: 480px) {
+    /* Container */
+    .container {
+        padding: 0 var(--spacing-3);
+    }
+
+    /* Header */
+    .nav-container {
+        padding: 0 var(--spacing-3);
+    }
+
+    .nav-logo {
+        font-size: var(--font-size-lg);
+    }
+
+    .nav-logo i {
+        font-size: var(--font-size-xl);
+    }
+
+    /* Main Content */
+    .main-content {
+        margin-top: 70px;
+    }
+
+    .section {
+        padding: var(--spacing-8) 0;
+    }
+
+    /* Hero */
+    .hero {
+        padding: 0 var(--spacing-3);
+    }
+
+    .hero-title {
+        font-size: var(--font-size-2xl);
+    }
+
+    .hero-subtitle {
+        font-size: var(--font-size-base);
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        gap: var(--spacing-3);
+    }
+
+    .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .hero-illustration {
+        width: 200px;
+        height: 200px;
+    }
+
+    .hero-illustration i {
+        font-size: 4rem;
+    }
+
+    /* Section Titles */
+    .section-title {
+        font-size: var(--font-size-2xl);
+    }
+
+    .section-subtitle {
+        font-size: var(--font-size-base);
+    }
+
+    /* Auth */
+    .auth-container {
+        padding: var(--spacing-4);
+    }
+
+    .auth-card {
+        padding: var(--spacing-6);
+    }
+
+    /* Quiz */
+    .quiz-intro {
+        padding: var(--spacing-6);
+    }
+
+    .quiz-intro i {
+        font-size: 3rem;
+    }
+
+    .quiz-intro h3 {
+        font-size: var(--font-size-xl);
+    }
+
+    .quiz-question {
+        padding: var(--spacing-6);
+    }
+
+    .quiz-question h3 {
+        font-size: var(--font-size-lg);
+    }
+
+    .quiz-option {
+        padding: var(--spacing-3);
+        font-size: var(--font-size-sm);
+    }
+
+    /* Simulator */
+    .simulator-form {
+        padding: var(--spacing-6);
+    }
+
+    .simulator-result {
+        padding: var(--spacing-6);
+    }
+
+    /* Investment */
+    .investment-simulator {
+        padding: var(--spacing-6);
+    }
+
+    .investment-icon {
+        width: 60px;
+        height: 60px;
+    }
+
+    .investment-icon i {
+        font-size: var(--font-size-2xl);
+    }
+
+    /* Blog */
+    .blog-header {
+        padding: var(--spacing-4);
+    }
+
+    .blog-content {
+        padding: var(--spacing-4);
+    }
+
+    .blog-title {
+        font-size: var(--font-size-lg);
+    }
+
+    /* Profile */
+    .profile-sidebar {
+        padding: var(--spacing-4);
+    }
+
+    .profile-avatar i {
+        font-size: 4rem;
+    }
+
+    .tab-content {
+        padding: var(--spacing-6);
+    }
+
+    /* Cards */
+    .feature-card,
+    .testimonial-card,
+    .investment-card,
+    .guide-card,
+    .tip-card,
+    .stat-card {
+        padding: var(--spacing-4);
+    }
+
+    /* Forms */
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        padding: var(--spacing-2);
+        font-size: var(--font-size-sm);
+    }
+
+    /* Buttons */
+    .btn {
+        padding: var(--spacing-2) var(--spacing-4);
+        font-size: var(--font-size-sm);
+    }
+
+    /* Footer */
+    .footer {
+        padding: var(--spacing-8) 0 var(--spacing-4);
+    }
+
+    .footer-content {
+        gap: var(--spacing-4);
+    }
+
+    .footer-section h3,
+    .footer-section h4 {
+        font-size: var(--font-size-lg);
+    }
+}
+
+/* Landscape Mobile (480px - 768px) */
+@media (max-width: 768px) and (orientation: landscape) {
+    .hero {
+        grid-template-columns: 1fr 1fr;
+        gap: var(--spacing-6);
+    }
+
+    .hero-title {
+        font-size: var(--font-size-2xl);
+    }
+
+    .hero-illustration {
+        width: 150px;
+        height: 150px;
+    }
+
+    .hero-illustration i {
+        font-size: 3rem;
+    }
+
+    .investments-content {
+        grid-template-columns: 1fr 1fr;
+        gap: var(--spacing-6);
+    }
+
+    .parents-guides {
+        grid-template-columns: 1fr 1fr;
+        gap: var(--spacing-4);
+    }
+}
+
+/* Large screens (1200px e acima) */
+@media (min-width: 1200px) {
+    .container {
+        max-width: 1400px;
+    }
+
+    .hero {
+        max-width: 1400px;
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .testimonials-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .education-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .blog-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .tips-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/* Extra large screens (1600px e acima) */
+@media (min-width: 1600px) {
+    .container {
+        max-width: 1600px;
+    }
+
+    .hero {
+        max-width: 1600px;
+    }
+
+    .section-title {
+        font-size: var(--font-size-4xl);
+    }
+
+    .hero-title {
+        font-size: 3.5rem;
+    }
+}
+
+/* High DPI displays */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    .hero-illustration,
+    .feature-icon,
+    .investment-icon,
+    .guide-icon {
+        image-rendering: -webkit-optimize-contrast;
+        image-rendering: crisp-edges;
+    }
+}
+
+/* Print styles */
+@media print {
+    .header,
+    .footer,
+    .nav-toggle,
+    .btn,
+    .quiz-actions,
+    .simulator-result,
+    .investment-result {
+        display: none !important;
+    }
+
+    .main-content {
+        margin-top: 0;
+    }
+
+    .section {
+        display: block !important;
+        page-break-inside: avoid;
+        padding: var(--spacing-4) 0;
+    }
+
+    .section-title {
+        color: var(--gray-900) !important;
+    }
+
+    .hero-title,
+    .hero-subtitle {
+        color: var(--gray-900) !important;
+    }
+
+    .feature-card,
+    .testimonial-card,
+    .investment-card,
+    .guide-card,
+    .tip-card,
+    .stat-card {
+        box-shadow: none;
+        border: 1px solid var(--gray-300);
+    }
+}
+
+/* Reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    .hero-content,
+    .hero-image {
+        animation: none;
+    }
+
+    .feature-card:hover,
+    .testimonial-card:hover,
+    .investment-card:hover,
+    .guide-card:hover,
+    .tip-card:hover,
+    .blog-card:hover {
+        transform: none;
+    }
+
+    .btn:hover {
+        transform: none;
+    }
+
+    .nav-menu {
+        transition: none;
+    }
+
+    .progress-fill {
+        transition: none;
+    }
+}
+
+/* Dark mode support (if implemented) */
+@media (prefers-color-scheme: dark) {
+    /* This would be implemented if dark mode is added */
+    /* For now, we maintain the light theme */
+}
+
+/* Focus styles for better accessibility */
+@media (prefers-reduced-motion: no-preference) {
+    *:focus {
+        transition: outline 0.2s ease;
+    }
+}
+
+/* High contrast mode */
+@media (prefers-contrast: high) {
+    :root {
+        --primary-color: #0000FF;
+        --secondary-color: #008000;
+        --accent-color: #FF8C00;
+        --gray-600: #000000;
+        --gray-800: #000000;
+    }
+
+    .btn {
+        border: 2px solid currentColor;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        border: 2px solid currentColor;
+    }
+}
+
+/* Container queries (for future support) */
+@container (max-width: 400px) {
+    .feature-card {
+        padding: var(--spacing-4);
+    }
+
+    .feature-card h3 {
+        font-size: var(--font-size-lg);
+    }
+}
+
+/* Hover support detection */
+@media (hover: hover) {
+    .feature-card:hover,
+    .testimonial-card:hover,
+    .investment-card:hover,
+    .guide-card:hover,
+    .tip-card:hover,
+    .blog-card:hover {
+        transform: translateY(-4px);
+        box-shadow: var(--shadow-lg);
+    }
+
+    .btn:hover {
+        transform: translateY(-2px);
+        box-shadow: var(--shadow-lg);
+    }
+}
+
+/* No hover support (touch devices) */
+@media (hover: none) {
+    .feature-card,
+    .testimonial-card,
+    .investment-card,
+    .guide-card,
+    .tip-card,
+    .blog-card {
+        transform: none;
+    }
+
+    .btn {
+        transform: none;
+    }
+
+    /* Make buttons larger for touch */
+    .btn {
+        min-height: 48px;
+        padding: var(--spacing-4) var(--spacing-6);
+    }
+
+    .quiz-option {
+        min-height: 48px;
+        padding: var(--spacing-4);
+    }
+}
