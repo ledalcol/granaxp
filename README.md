@@ -318,32 +318,6 @@ EXPOSE 3000
 CMD ["npm", "start"]
 ```
 
-## 🤝 Contribuição
-
-1. Fork o projeto
-2. Crie uma branch para sua feature (`git checkout -b feature/AmazingFeature`)
-3. Commit suas mudanças (`git commit -m 'Add some AmazingFeature'`)
-4. Push para a branch (`git push origin feature/AmazingFeature`)
-5. Abra um Pull Request
-
-## 📄 Licença
-
-Este projeto está sob a licença MIT. Veja o arquivo `LICENSE` para mais detalhes.
-
-## 👥 Equipe
-
-- **Desenvolvimento**: Equipe Finanças Sem Crise
-- **Design**: Foco em UX/UI acessível
-- **Educação**: Conteúdo validado por especialistas
-
-## 📞 Suporte
-
-Para dúvidas, sugestões ou problemas:
-
-- **Email**: contato@financassemcrise.com
-- **Issues**: Use o sistema de issues do GitHub
-- **Documentação**: Consulte este README e a documentação da API
-
 ## 🎯 Roadmap
 
 ### Próximas Funcionalidades
@@ -365,5 +339,3 @@ Para dúvidas, sugestões ou problemas:
 - [ ] CI/CD pipeline
 
 ---
-
-**Finanças Sem Crise** - Transformando a educação financeira dos jovens! 💰✨
